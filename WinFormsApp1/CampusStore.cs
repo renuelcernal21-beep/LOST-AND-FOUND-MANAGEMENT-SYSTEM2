@@ -34,5 +34,15 @@ namespace WinFormsApp1
             Items.Insert(0, item); 
             ItemsChanged?.Invoke();
         }
+        public static class UserStore
+        {
+            public static Dictionary<string, string> Users { get; } = new() { ["admin"] = "1234" };
+        }
+
+        public static class AppSettings
+        {
+            public static string SystemName { get; set; } = "CAMPUS FIND";
+            public static bool ConfirmDelete { get; set; } = true;
+        }
     }
 }

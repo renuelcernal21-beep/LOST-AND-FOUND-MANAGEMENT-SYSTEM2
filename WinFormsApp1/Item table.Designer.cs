@@ -36,6 +36,7 @@
             button2_Click = new Button();
             button1 = new Button();
             label1 = new Label();
+            pictureBox1 = new PictureBox();
             lblTitle = new Label();
             lblSubtitle = new Label();
             txtSearch = new TextBox();
@@ -49,10 +50,11 @@
             Column6 = new DataGridViewTextBoxColumn();
             Column7 = new DataGridViewTextBoxColumn();
             lblShowing = new Label();
-            pictureBox1 = new PictureBox();
+            btnDelete = new Button();
+            btnStatus = new Button();
             panel1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             SuspendLayout();
             // 
             // panel1
@@ -130,6 +132,16 @@
             label1.TabIndex = 1;
             label1.Text = "CAMPUS FIND ";
             // 
+            // pictureBox1
+            // 
+            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
+            pictureBox1.Location = new Point(0, -3);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(201, 561);
+            pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox1.TabIndex = 16;
+            pictureBox1.TabStop = false;
+            // 
             // lblTitle
             // 
             lblTitle.AutoSize = true;
@@ -165,6 +177,7 @@
             btnSearch.TabIndex = 5;
             btnSearch.Text = "Search";
             btnSearch.UseVisualStyleBackColor = true;
+            btnSearch.Click += btnSearch_Click;
             // 
             // dataGridView1
             // 
@@ -173,7 +186,7 @@
             dataGridView1.Columns.AddRange(new DataGridViewColumn[] { Column1, Column2, Column3, Column4, Column5, Column6, Column7 });
             dataGridView1.Location = new Point(208, 174);
             dataGridView1.Name = "dataGridView1";
-            dataGridView1.Size = new Size(595, 194);
+            dataGridView1.Size = new Size(587, 200);
             dataGridView1.TabIndex = 6;
             dataGridView1.CellContentClick += dataGridView1_CellContentClick;
             // 
@@ -221,15 +234,25 @@
             lblShowing.TabIndex = 7;
             lblShowing.Text = "Showing 1 to 5 of 25 items";
             // 
-            // pictureBox1
+            // btnDelete
             // 
-            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(0, -3);
-            pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(201, 561);
-            pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
-            pictureBox1.TabIndex = 16;
-            pictureBox1.TabStop = false;
+            btnDelete.Location = new Point(451, 439);
+            btnDelete.Name = "btnDelete";
+            btnDelete.Size = new Size(122, 46);
+            btnDelete.TabIndex = 8;
+            btnDelete.Text = "Delete";
+            btnDelete.UseVisualStyleBackColor = true;
+            btnDelete.Click += btnDelete_Click;
+            // 
+            // btnStatus
+            // 
+            btnStatus.Location = new Point(619, 439);
+            btnStatus.Name = "btnStatus";
+            btnStatus.Size = new Size(122, 46);
+            btnStatus.TabIndex = 9;
+            btnStatus.Text = "Change Status";
+            btnStatus.UseVisualStyleBackColor = true;
+            btnStatus.Click += btnStatus_Click;
             // 
             // Item_table
             // 
@@ -237,6 +260,8 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Silver;
             ClientSize = new Size(827, 559);
+            Controls.Add(btnStatus);
+            Controls.Add(btnDelete);
             Controls.Add(lblShowing);
             Controls.Add(dataGridView1);
             Controls.Add(btnSearch);
@@ -249,8 +274,8 @@
             Load += Item_table_Load;
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -278,5 +303,7 @@
         private DataGridViewTextBoxColumn Column7;
         private Label lblShowing;
         private PictureBox pictureBox1;
+        private Button btnDelete;
+        private Button btnStatus;
     }
 }

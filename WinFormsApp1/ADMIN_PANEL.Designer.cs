@@ -36,6 +36,7 @@
             button2 = new Button();
             button1 = new Button();
             label1 = new Label();
+            pictureBox1 = new PictureBox();
             label2 = new Label();
             label3 = new Label();
             label5 = new Label();
@@ -44,7 +45,6 @@
             button6 = new Button();
             button7 = new Button();
             button8 = new Button();
-            pictureBox1 = new PictureBox();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
@@ -124,6 +124,17 @@
             label1.TabIndex = 1;
             label1.Text = "CAMPUS FIND ";
             // 
+            // pictureBox1
+            // 
+            pictureBox1.BackColor = Color.White;
+            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
+            pictureBox1.Location = new Point(0, 0);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(197, 531);
+            pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox1.TabIndex = 16;
+            pictureBox1.TabStop = false;
+            // 
             // label2
             // 
             label2.AutoSize = true;
@@ -181,6 +192,7 @@
             button6.TabIndex = 11;
             button6.Text = "Manage Users";
             button6.UseVisualStyleBackColor = false;
+            button6.Click += button6_Click;
             // 
             // button7
             // 
@@ -192,6 +204,7 @@
             button7.TabIndex = 12;
             button7.Text = "System Settings";
             button7.UseVisualStyleBackColor = false;
+            button7.Click += button7_Click;
             // 
             // button8
             // 
@@ -204,17 +217,6 @@
             button8.Text = "Database Backup";
             button8.UseVisualStyleBackColor = false;
             button8.Click += button8_Click;
-            // 
-            // pictureBox1
-            // 
-            pictureBox1.BackColor = Color.White;
-            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(0, 0);
-            pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(197, 531);
-            pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
-            pictureBox1.TabIndex = 16;
-            pictureBox1.TabStop = false;
             // 
             // ADMIN_PANEL
             // 

@@ -1,5 +1,6 @@
 using System;
 using System.Windows.Forms;
+using static WinFormsApp1.CampusStore;
 
 namespace WinFormsApp1
 {
@@ -16,12 +17,13 @@ namespace WinFormsApp1
             string user = textBox1.Text.Trim();
             string pass = textBox2.Text;
 
-            if (user == "admin" && pass == "1234")
+            if (UserStore.Users.TryGetValue(user, out var saved) && saved == pass)
             {
                 MessageBox.Show("Login Successful! Welcome, Admin!");
                 Dashboard dashboardForm = new Dashboard();
                 dashboardForm.Show();
                 this.Hide();
+                MessageBox.Show($"Login Successful! Welcome to {AppSettings.SystemName}!");
             }
             else
             {

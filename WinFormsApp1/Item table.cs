@@ -6,6 +6,7 @@ using System.Drawing;
 using System.Text;
 using System.Windows.Forms;
 using static System.Windows.Forms.VisualStyles.VisualStyleElement;
+using static WinFormsApp1.CampusStore;
 
 namespace WinFormsApp1
 {
@@ -16,7 +17,7 @@ namespace WinFormsApp1
 
         {
             InitializeComponent();
- 
+
             LoadSampleItems();
 
         }
@@ -47,14 +48,10 @@ namespace WinFormsApp1
             dataGridView1.Rows.Clear();
             foreach (var item in CampusStore.Items)
             {
-                dataGridView1.Rows.Add(
-                    item.ItemName,
-                    item.Category,
-                    item.Type,
-                    item.Location,
-                    item.DateReported,
-                    item.Status
-                );
+                int i = dataGridView1.Rows.Add(item.ItemName, item.Category, item.Type,
+                    item.Location, item.DateReported, item.Status);
+                dataGridView1.Rows[i].Tag = item;
+               
             }
         }
 
@@ -82,36 +79,33 @@ namespace WinFormsApp1
 
         private void DeleteSelectedItem()
         {
-            if (dataGridView1.CurrentRow == null || dataGridView1.CurrentRow.IsNewRow)
+            if (dataGridView1.CurrentRow?.Tag is not CampusItem item)
             {
                 MessageBox.Show("Pumili muna ng row na ide-delete.");
                 return;
             }
 
-            DialogResult result = MessageBox.Show(
-                "I-delete ang napiling item?",
-                "Confirm Delete",
-                MessageBoxButtons.YesNo,
-                MessageBoxIcon.Question
-            );
-
-            if (result == DialogResult.Yes)
+            if (!AppSettings.ConfirmDelete || MessageBox.Show("I-delete ang napiling item?",
+    "Confirm Delete", MessageBoxButtons.YesNo) == DialogResult.Yes)
             {
-                dataGridView1.Rows.Remove(dataGridView1.CurrentRow);
+                CampusStore.Items.Remove(item);
+                LoadSampleItems();
+                FilterItems();
             }
         }
 
+
         private void ToggleSelectedStatus()
         {
-            if (dataGridView1.CurrentRow == null || dataGridView1.CurrentRow.IsNewRow)
+            if (dataGridView1.CurrentRow?.Tag is not CampusItem item)
             {
                 MessageBox.Show("Pumili muna ng row.");
                 return;
             }
 
-            var statusCell = dataGridView1.CurrentRow.Cells[6];
-            string current = statusCell.Value?.ToString() ?? "Unclaimed";
-            statusCell.Value = (current == "Claimed") ? "Unclaimed" : "Claimed";
+            item.Status = item.Status == "Claimed" ? "Unclaimed" : "Claimed";
+            LoadSampleItems();
+            FilterItems();
         }
 
         private void button1_Click(object sender, EventArgs e)
@@ -146,6 +140,21 @@ namespace WinFormsApp1
         private void lblSubtitle_Click(object sender, EventArgs e)
         {
 
+        }
+
+        private void btnSearch_Click(object sender, EventArgs e)
+        {
+            FilterItems();
+        }
+
+        private void btnDelete_Click(object sender, EventArgs e)
+        {
+            DeleteSelectedItem();
+        }
+
+        private void btnStatus_Click(object sender, EventArgs e)
+        {
+            ToggleSelectedStatus();
         }
     }
 }

@@ -121,7 +121,7 @@
   <data name="pictureBox1.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAAU8AAAJVCAIAAADRCuDFAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        wAAADsABataJCQAA/7JJREFUeF7svQWUHFeaoKuzc3b37czuvNm3O9g93T09ze12t6HNbMsgGSTLsmSB
+        vgAADr4B6kKxwAAA/7JJREFUeF7svQWUHFeaoKuzc3b37czuvNm3O9g93T09ze12t6HNbMsgGSTLsmSB
         xcy2JIssRlssWbJkMVepmCuZmZkZipkp34m8WVFR8WdGZaVSpZJc53wnTmZkZGRk3PvF5XvHXc5SIK5k
         KxFXc1RXc1TXctVxIX16PU+DuFWoj8vNouFxI197s0CHwE9yu8iAtreLDHeKjZml5rtllrtllqxya2a5
         ZXgQvptNs+XQ7Yg8ppOafJYLUcB2p0whx4Mo4noRhRxfEddfxPUX8wIlfH+pIIAoFwdokiBdGmLKK1iK
@@ -5471,28 +5471,10 @@
   <metadata name="Column5.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
-  <metadata name="Column.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
-    <value>True</value>
-  </metadata>
-  <metadata name="Column1.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
-    <value>True</value>
-  </metadata>
-  <metadata name="Column2.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
-    <value>True</value>
-  </metadata>
-  <metadata name="Column3.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
-    <value>True</value>
-  </metadata>
-  <metadata name="Column4.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
-    <value>True</value>
-  </metadata>
-  <metadata name="Column5.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
-    <value>True</value>
-  </metadata>
   <data name="pictureBox4.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAAWgAAAFoCAIAAAD1h/aCAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        wgAADsIBFShKgAAAtldJREFUeF7svQd8JMW19l3KWdq85OSMs439Xl+MDSxsUB5p8ihsYllyNMGAMdgY
+        wAAADsABataJCQAAtldJREFUeF7svQd8JMW19l3KWdq85OSMs439Xl+MDSxsUB5p8ihsYllyNMGAMdgY
         m2QMxsYYgwkmZ9isnOPkPMrSSqs4ufP0+X41o1nsnp3V1X7Cm/r/Pve+wNVMV3dXP1NddeocBCIiIiKL
         BAn/g4iIiMhCiMYhIiKyaETjEBERWTSicYiIiCwa0ThEREQWjWgcIiIii0Y0DhERkUUjGoeIiMiiEY1D
         RERk0YjGISIismhE4xAREVk0onGIiIgsGtE4REREFo1oHCIiIotGNA4REZFFIxqHiIjIohGNQ0REZNGI

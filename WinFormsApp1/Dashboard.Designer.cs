@@ -51,6 +51,9 @@
             pictureBox4 = new PictureBox();
             pictureBox2 = new PictureBox();
             pictureBox3 = new PictureBox();
+            lblTotal = new Label();
+            lblLost = new Label();
+            lblFound = new Label();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
@@ -256,12 +259,45 @@
             pictureBox3.TabIndex = 18;
             pictureBox3.TabStop = false;
             // 
+            // lblTotal
+            // 
+            lblTotal.AutoSize = true;
+            lblTotal.Font = new Font("Segoe UI", 12F);
+            lblTotal.Location = new Point(243, 235);
+            lblTotal.Name = "lblTotal";
+            lblTotal.Size = new Size(100, 21);
+            lblTotal.TabIndex = 19;
+            lblTotal.Text = "Total Items: 0";
+            // 
+            // lblLost
+            // 
+            lblLost.AutoSize = true;
+            lblLost.Font = new Font("Segoe UI", 12F);
+            lblLost.Location = new Point(463, 235);
+            lblLost.Name = "lblLost";
+            lblLost.Size = new Size(122, 21);
+            lblLost.TabIndex = 20;
+            lblLost.Text = "Missing Items: 0";
+            // 
+            // lblFound
+            // 
+            lblFound.AutoSize = true;
+            lblFound.Font = new Font("Segoe UI", 12F);
+            lblFound.Location = new Point(689, 235);
+            lblFound.Name = "lblFound";
+            lblFound.Size = new Size(112, 21);
+            lblFound.TabIndex = 21;
+            lblFound.Text = "Found Items: 0";
+            // 
             // Dashboard
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Silver;
             ClientSize = new Size(855, 529);
+            Controls.Add(lblFound);
+            Controls.Add(lblLost);
+            Controls.Add(lblTotal);
             Controls.Add(pictureBox3);
             Controls.Add(pictureBox2);
             Controls.Add(pictureBox4);
@@ -309,5 +345,8 @@
         private PictureBox pictureBox4;
         private PictureBox pictureBox2;
         private PictureBox pictureBox3;
+        private Label lblTotal;
+        private Label lblLost;
+        private Label lblFound;
     }
 }

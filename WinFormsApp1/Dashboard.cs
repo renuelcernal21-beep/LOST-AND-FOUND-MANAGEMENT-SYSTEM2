@@ -37,9 +37,13 @@ namespace WinFormsApp1
 
         private void LoadDashboardRows()
         {
-            if (dataGridView1.Columns.Count == 0) return;
+            lblTotal.Text = $"Total Items: {CampusStore.Items.Count}";
+            lblLost.Text = $"Missing Items: {CampusStore.Items.Count(x => x.Type == "Lost")}";
+            lblFound.Text = $"Found Items: {CampusStore.Items.Count(x => x.Type == "Found")}";
 
+            if (dataGridView1.Columns.Count == 0) return;
             dataGridView1.Rows.Clear();
+
             int no = 1;
             foreach (var item in CampusStore.Items)
             {
@@ -176,5 +180,7 @@ namespace WinFormsApp1
         {
 
         }
+       
     }
+ 
 }
