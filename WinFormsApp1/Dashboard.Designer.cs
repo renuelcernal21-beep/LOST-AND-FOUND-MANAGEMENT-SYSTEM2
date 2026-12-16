@@ -272,6 +272,7 @@
             // lblLost
             // 
             lblLost.AutoSize = true;
+            lblLost.BackColor = Color.Red;
             lblLost.Font = new Font("Segoe UI", 12F);
             lblLost.Location = new Point(463, 235);
             lblLost.Name = "lblLost";
@@ -282,6 +283,7 @@
             // lblFound
             // 
             lblFound.AutoSize = true;
+            lblFound.BackColor = Color.Green;
             lblFound.Font = new Font("Segoe UI", 12F);
             lblFound.Location = new Point(689, 235);
             lblFound.Name = "lblFound";
